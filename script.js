@@ -16,7 +16,7 @@ const DATA = {
   nama: "SAHBAN NURIZKKY",
 
   // Nama panggilan singkat (1 kata). Tampil sebagai logo di pojok kiri atas.
-  panggilan: "Banz",
+  panggilan: "Banz Tampan",
 
   // Kota tempat tinggal sekarang. Tampil di kartu "Domisili".
   kota: "Cikajang Kab Garut",
@@ -134,7 +134,7 @@ const DATA = {
   kontak: [
     { icon: "fa-solid fa-envelope", label: "Email", value: "nurizkisahban5@email.com", link: "mailto:rizky.pratama@email.com" },
     { icon: "fa-brands fa-whatsapp", label: "WhatsApp", value: "+62 83168978050", link: "https://wa.me/6283168978050" },
-    { icon: "fa-brands fa-linkedin-in", label: "LinkedIn", value: "linkedin.com/in/rizkypratama", link: "https://linkedin.com/in/banztampan" },
+    { icon: "fa-brands fa-linkedin-in", label: "LinkedIn", value: "linkedin.com/in/banztampan", link: "https://linkedin.com/in/banztampan" },
   ],
 
   // Ikon media sosial di halaman depan. Ganti "username" dengan akun Anda.
