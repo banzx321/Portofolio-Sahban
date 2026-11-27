@@ -132,9 +132,9 @@ const DATA = {
   //  • WhatsApp  → "https://wa.me/628xxxx" (62 + nomor tanpa 0, tanpa spasi/strip)
   //  • Instagram → "https://instagram.com/username"
   kontak: [
-    { icon: "fa-solid fa-envelope", label: "Email", value: "rizky.pratama@email.com", link: "mailto:rizky.pratama@email.com" },
-    { icon: "fa-brands fa-whatsapp", label: "WhatsApp", value: "+62 812-3456-7890", link: "https://wa.me/6281234567890" },
-    { icon: "fa-brands fa-linkedin-in", label: "LinkedIn", value: "linkedin.com/in/rizkypratama", link: "https://linkedin.com/in/rizkypratama" },
+    { icon: "fa-solid fa-envelope", label: "Email", value: "nurizkisahban5@email.com", link: "mailto:rizky.pratama@email.com" },
+    { icon: "fa-brands fa-whatsapp", label: "WhatsApp", value: "+62 83168978050", link: "https://wa.me/6283168978050" },
+    { icon: "fa-brands fa-linkedin-in", label: "LinkedIn", value: "linkedin.com/in/rizkypratama", link: "https://linkedin.com/in/banztampan" },
   ],
 
   // Ikon media sosial di halaman depan. Ganti "username" dengan akun Anda.
