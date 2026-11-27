@@ -140,10 +140,10 @@ const DATA = {
   // Ikon media sosial di halaman depan. Ganti "username" dengan akun Anda.
   // Hapus satu baris { ... } jika tidak punya akun tersebut.
   sosmed: [
-    { icon: "fa-brands fa-instagram", link: "https://instagram.com/rizkypratama" },
-    { icon: "fa-brands fa-github", link: "https://github.com/rizkypratama" },
-    { icon: "fa-brands fa-linkedin-in", link: "https://linkedin.com/in/rizkypratama" },
-    { icon: "fa-brands fa-whatsapp", link: "https://wa.me/6281234567890" },
+    { icon: "fa-brands fa-instagram", link: "https://instagram.com/itz.bnzx" },
+    { icon: "fa-brands fa-github", link: "https://github.com/banzoffc" },
+    { icon: "fa-brands fa-linkedin-in", link: "https://linkedin.com/in/banztampan" },
+    { icon: "fa-brands fa-whatsapp", link: "https://wa.me/6283168978050" },
   ],
 };
 
